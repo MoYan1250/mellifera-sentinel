@@ -14,7 +14,7 @@
   "author": "MoYan1250",
   "license": "MIT",
   "dependencies": {
-    "discord.js": "^14.15.3",
+    "discord.js": "^14.29.0",
     "dotenv": "^16.4.5"
   },
   "engines": {
